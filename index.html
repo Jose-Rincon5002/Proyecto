@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>DONA VIDA</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="js/main.js"></script>
+
+    <script src="js/map.js"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <h1>DONA VIDA</h1>
+
+        <ul class="menu">
+          <li><a href="#inicio">Inicio</a></li>
+
+          <li><a href="#campanas">Campañas</a></li>
+
+          <li><a href="#mapa-section">Mapa</a></li>
+
+          <li><a href="#registro">Registro</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <h2>Dona sangre, salva vidas</h2>
+
+        <p>Encuentra campañas activas y puntos de donación cercanos.</p>
+
+        <a href="#registro" class="btn"> Registrarme </a>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="card">
+        <h3>540+</h3>
+        <p>Donaciones</p>
+      </div>
+
+      <div class="card">
+        <h3>12</h3>
+        <p>Campañas</p>
+      </div>
+
+      <div class="card">
+        <h3>8</h3>
+        <p>Hospitales</p>
+      </div>
+    </section>
+
+    <section class="campaigns" id="campanas">
+      <h2>Campañas Activas</h2>
+
+      <div class="campaign-container">
+        <div class="campaign-card">
+          <h3>Universidad Central</h3>
+          <p>Bogotá</p>
+          <p>25 Mayo</p>
+          <p>Tipo O+</p>
+        </div>
+
+        <div class="campaign-card">
+          <h3>Hospital Norte</h3>
+          <p>Medellín</p>
+          <p>28 Mayo</p>
+          <p>Tipo A-</p>
+        </div>
+
+        <div class="campaign-card">
+          <h3>Cruz Roja</h3>
+          <p>Cali</p>
+          <p>30 Mayo</p>
+          <p>Tipo B+</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="map-section" id="mapa-section">
+      <h2>Puntos de Donación</h2>
+
+      <div id="map"></div>
+    </section>
+
+    <section class="form-section" id="registro">
+      <h2>Registro de Donantes</h2>
+
+      <form id="donorForm">
+        <input type="text" id="name" placeholder="Nombre completo" />
+
+        <input type="email" id="email" placeholder="Correo electrónico" />
+
+        <input type="text" id="blood" placeholder="Tipo de sangre" />
+
+        <button type="submit">Registrarme</button>
+      </form>
+
+      <p id="message"></p>
+    </section>
+
+    <footer class="footer">
+      <p>2026 DONA VIDA</p>
+    </footer>
+  </body>
+</html>
